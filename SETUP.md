@@ -18,7 +18,7 @@ When you run `setup.sh`, these are replaced with your project's values.
 | ---------------- | ------------------------------------ | ------------------------------ |
 | `test`           | cicd-standard.yaml (`jf-project`)    | JFrog Artifactory project name |
 | `test-build`     | cicd-standard.yaml (`jf-build-name`) | JFrog build identifier         |
-| `[PROJECT_NAME]` | README.md, CONTRIBUTING.md           | Human-readable project name    |
+| `deepagents-aerospike` | README.md, CONTRIBUTING.md           | Human-readable project name    |
 | `CODEOWNERS`     | .github/CODEOWNERS                   | Team/user who owns the code    |
 
 ## Required GitHub Secrets
